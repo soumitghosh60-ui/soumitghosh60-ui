@@ -2,6 +2,8 @@
 
 **Aspiring Data Scientist | Biology Enthusiast | Python Learner**
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--3998--7315-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-3998-7315)
+
 I'm a science student building my skills at the intersection of **data science** and **biology**. I believe the most interesting questions of the next decade — from genomics to drug discovery — will be answered by people who understand both living systems *and* data.
 
 ---
@@ -33,6 +35,7 @@ I'm a science student building my skills at the intersection of **data science**
 3. Study Biology at university, then specialise in bioinformatics / data science
 
 ### 📫 Reach me
+- ORCID: [0009-0007-3998-7315](https://orcid.org/0009-0007-3998-7315)
 - Email: soumitg387@gmail.com
 
 > *"In God we trust; all others must bring data."* — W. Edwards Deming
