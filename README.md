@@ -1,16 +1,31 @@
 # Soumit Ghosh
 
-I’m a science student preparing to study **Biology** at university. I’m especially interested in how plants respond to their environment, how traits pass from one generation to the next, and how we measure variation within a species.
+**Biology · Plant variation · Genetics**
 
-[Bio Data Lab](https://github.com/soumitghosh60-ui/bio-data-lab#projects) · [ORCID 0009-0007-3998-7315](https://orcid.org/0009-0007-3998-7315) · [Email me](mailto:soumitg387@gmail.com)
+I’m preparing to study biology at university. I use Python to explore how plants grow, how traits are inherited and how the way we sample flowers can change what we see.
 
-## What changes when we group flowers by species?
+[Featured study](https://github.com/soumitghosh60-ui/bio-data-lab/tree/main/studies/iris-selection) · [Bio Data Lab](https://github.com/soumitghosh60-ui/bio-data-lab#projects) · [ORCID 0009-0007-3998-7315](https://orcid.org/0009-0007-3998-7315) · [Email me](mailto:soumitg387@gmail.com)
+
+## What happens when short-petalled flowers are left out?
+
+In the Iris dataset, keeping only flowers with petals at least 17 mm long leaves 106 flowers. The correlation between sepal width and petal length is then close to zero (*r* = +0.029).
+
+Seven flowers sit just below that cutoff. **Adding back any three of them makes the correlation negative** in all 35 possible combinations. This is a result about how the sample was selected. It doesn’t establish a biological threshold.
+
+[![Adding one flower restored a negative correlation in 4 of 7 cases, two in 19 of 21 cases, and three in 35 of 35 cases.](https://raw.githubusercontent.com/soumitghosh60-ui/bio-data-lab/main/studies/iris-selection/readmission.svg)](https://github.com/soumitghosh60-ui/bio-data-lab/tree/main/studies/iris-selection)
+
+[Read the exploratory report](https://github.com/soumitghosh60-ui/bio-data-lab/tree/main/studies/iris-selection) · [Reproduce the analysis](https://github.com/soumitghosh60-ui/bio-data-lab/blob/main/studies/iris-selection/iris_selection.py) · [Methods and limitations](https://github.com/soumitghosh60-ui/bio-data-lab/tree/main/studies/iris-selection#interpretation-and-limits)
+
+<details>
+<summary>Background · Why compare flowers within species?</summary>
 
 Across 150 iris flowers, wider sepals tended to go with shorter petals. When I looked at each species separately, wider sepals tended to go with longer petals in all three groups.
 
 [![Pearson correlation between sepal width and petal length. All 150 flowers combined, −0.43. Within species, setosa +0.18, versicolor +0.56 and virginica +0.40.](assets/iris-correlation.svg)](https://github.com/soumitghosh60-ui/bio-data-lab/blob/main/iris_visuals.py)
 
 [Read the analysis](https://github.com/soumitghosh60-ui/bio-data-lab#day-10) · [View the Python code](https://github.com/soumitghosh60-ui/bio-data-lab/blob/main/iris_visuals.py)
+
+</details>
 
 ## Selected biology projects
 
