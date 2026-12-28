@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="312" viewBox="0 0 900 312" role="img" aria-labelledby="title desc">
+  <title id="title">Iris · Sepal width and petal length</title>
+  <desc id="desc">Pearson correlation for 150 flowers is −0.43. Within the three species, each with 50 flowers, it is positive. Setosa +0.18, versicolor +0.56 and virginica +0.40.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="0.35">
+      <stop stop-color="#101c34"/><stop offset="1" stop-color="#102c38"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="312" rx="16" fill="url(#paper)"/>
+  <g font-family="Liberation Sans, Arial, sans-serif" fill="#eef6ff">
+    <text x="32" y="39" font-size="18" letter-spacing="2" font-weight="700" fill="#71e7d1">IRIS  /  150 FLOWERS</text>
+    <text x="865" y="39" font-size="19" text-anchor="end" fill="#bbcfdb">Pearson r</text>
+    <text x="32" y="78" font-size="30" font-weight="700">Sepal width and petal length</text>
+    <path d="M280 100v166 M420 100v166 M700 100v166 M840 100v166" stroke="#345063" stroke-dasharray="4 4"/>
+    <path d="M560 100v166" stroke="#a4bbc8" stroke-width="2"/>
+    <path d="M32 142h836" stroke="#395466"/>
+    <g font-size="23">
+      <text x="32" y="128" font-weight="700">All species</text>
+      <rect x="439.6" y="111" width="120.4" height="18" rx="3" fill="#ffb482"/>
+      <text x="426.6" y="128" text-anchor="end" fill="#ffb482" font-weight="700">−0.43</text>
+      <text x="32" y="172">Setosa</text>
+      <rect x="560" y="155" width="50.4" height="18" rx="3" fill="#5de2ca"/>
+      <text x="623.4" y="172" text-anchor="start" fill="#5de2ca" font-weight="700">+0.18</text>
+      <text x="32" y="213">Versicolor</text>
+      <rect x="560" y="196" width="156.8" height="18" rx="3" fill="#5de2ca"/>
+      <text x="729.8" y="213" text-anchor="start" fill="#5de2ca" font-weight="700">+0.56</text>
+      <text x="32" y="254">Virginica</text>
+      <rect x="560" y="237" width="112.0" height="18" rx="3" fill="#5de2ca"/>
+      <text x="685" y="254" text-anchor="start" fill="#5de2ca" font-weight="700">+0.40</text>
+    </g>
+    <g font-size="18" fill="#bbcfdb" text-anchor="middle">
+      <text x="280" y="292">−1</text><text x="420" y="292">−0.5</text><text x="560" y="292">0</text><text x="700" y="292">+0.5</text><text x="840" y="292">+1</text>
+    </g>
+  </g>
+</svg>
