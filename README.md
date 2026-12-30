@@ -4,7 +4,17 @@
 
 I’m preparing to study biology at university. I use Python to explore how plants grow, how traits are inherited and how the way we sample flowers can change what we see.
 
-[Featured study](https://github.com/soumitghosh60-ui/bio-data-lab/tree/main/studies/iris-selection) · [Bio Data Lab](https://github.com/soumitghosh60-ui/bio-data-lab#projects) · [ORCID 0009-0007-3998-7315](https://orcid.org/0009-0007-3998-7315) · [Email me](mailto:soumitg387@gmail.com)
+[Latest study](https://github.com/soumitghosh60-ui/bio-data-lab/tree/main/studies/plant-sampling) · [Bio Data Lab](https://github.com/soumitghosh60-ui/bio-data-lab#projects) · [ORCID 0009-0007-3998-7315](https://orcid.org/0009-0007-3998-7315) · [Email me](mailto:soumitg387@gmail.com)
+
+## Can equal species counts still produce a biased classifier?
+
+In a [study of Iris flowers and Flavia leaf images](https://github.com/soumitghosh60-ui/bio-data-lab/tree/main/studies/plant-sampling), the models received 19 training examples per species. Selecting only the longer-petalled flowers reduced *Iris virginica* recall from **93.6% to 74.1%** with linear discriminant analysis, even though overall accuracy fell by just 4.88 percentage points.
+
+The pattern varied by species. In Flavia, 14 of 32 species lost at least 10 points of recall when training used the shorter half of each species. Sampling across the full length range kept every species within 10 points of its random-sampling result.
+
+[![Flavia recall losses by training selection rule, using linear discriminant analysis.](https://raw.githubusercontent.com/soumitghosh60-ui/bio-data-lab/main/studies/plant-sampling/recall-loss.svg)](https://github.com/soumitghosh60-ui/bio-data-lab/tree/main/studies/plant-sampling)
+
+[Report and methods](https://github.com/soumitghosh60-ui/bio-data-lab/tree/main/studies/plant-sampling) · [PDF](https://github.com/soumitghosh60-ui/bio-data-lab/blob/main/studies/plant-sampling/Plant-Sampling-Study.pdf) · [বাংলায় ফলাফল](https://github.com/soumitghosh60-ui/bio-data-lab/blob/main/studies/plant-sampling/Plant-Sampling-BN.html) · [Code](https://github.com/soumitghosh60-ui/bio-data-lab/blob/main/studies/plant-sampling/study.py)
 
 ## What happens when short-petalled flowers are left out?
 
