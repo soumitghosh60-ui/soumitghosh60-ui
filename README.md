@@ -46,7 +46,7 @@ Does fertiliser have the same effect in low and high light? In a simulation with
 In a simulated two-trait cross, two of the four expected trait combinations were missing from a sample of 16 offspring. With 10,000 offspring, the frequencies came close to Mendel’s 9:3:3:1 ratio.
 
 **[Bioinformatics and sequencing data](https://github.com/soumitghosh60-ui/bio-data-lab/tree/main/bioqc)**  
-I built a small Python tool called **bioqc** and [compared its results with FastQC](https://github.com/soumitghosh60-ui/bio-data-lab/blob/main/bioqc/real_data_validation.md) on 12,709 reads from one public dataset. The [tests](https://github.com/soumitghosh60-ui/bio-data-lab/blob/main/bioqc/test_bioqc.py) document how the tool handles edge cases.
+I built a small Python tool called **bioqc** and [compared its results with FastQC](https://github.com/soumitghosh60-ui/bio-data-lab/blob/main/bioqc/real_data_validation.md) on 12,709 reads from one public dataset. It now checks adapter content, duplication, GC and per-base composition, k-mer enrichment and per-tile quality — including where a check is mostly noise at low depth. The [55 tests](https://github.com/soumitghosh60-ui/bio-data-lab/blob/main/bioqc/test_bioqc.py) document how the tool handles edge cases.
 
 ## How I study
 
